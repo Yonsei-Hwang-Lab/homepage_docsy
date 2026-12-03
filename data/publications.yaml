@@ -26,12 +26,6 @@ first_and_corresponding:
       details: "Submitted"
       doi_url: ""
     - year: 2026
-      title: "Protective Effects of MASLD in Chronic Hepatitis B Patients on the Risk for Liver Disease Progression"
-      authors: "Kunhee Kim, Jiwon Yang, Se-eun Han, Byungjin Hwang, Jonggi Choi, Hye Won Lee#"
-      journal: "Journal of Gastroenterology and Hepatology"
-      details: "Accepted
-      doi_url: ""
-    - year: 2026
       title: "Blood-Based Single-Cell and Bulk RNA sequencing Identifies CAD-Driven CD4+T Cell Dysfunction in Aggressive Small Clear Cell Renal Carcinoma"
       authors: "Eunchae Kim*, Jee Soo Park*, Seol Song, Se-eun Han, Byungjin Hwang#, Won Sik Ham#"
       journal: "International Journal of Surgery"
@@ -130,8 +124,8 @@ contributing_authors:
     - year: 2026
       title: "Protective Effects of MASLD in Chronic Hepatitis B Patients on the Risk for Liver Disease Progression"
       authors: "Kunhee Kim, Jiwon Yang, Se-eun Han, Byungjin Hwang, Jonggi Choi, Hye Won Lee#"
-      journal: ""
-      details: "In revision"
+      journal: "Journal of Gastroenterology and Hepatology"
+      details: "Accepted"
       doi_url: ""
     - year: 2025
       title: "Exercise alters transcriptional profiles of senescence and gut barrier integrity in intestinal crypts of aging mice"
